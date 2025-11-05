@@ -325,6 +325,22 @@
         </div>
       </div>
     </section>
+    <div class="container">
+      <div class="row">
+        {% for info in sherbime %}
+        <div class="col-12 col-md-6 col-lg-4">
+           <div class="card">
+            <img src="{{info.image_services.url}}" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">{{info.name_services}}</h5>
+              <p class="card-text">{{info.description_services}}</p>
+              <a href="#" class="btn btn-primary">Go somewhere</a>
+            </div>
+          </div>
+        </div>
+      {% end for %}
+      </div>
+    </div>
 {% include 'footer.html '%}
     <script>
       document.getElementById("year").textContent = new Date().getFullYear();

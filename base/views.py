@@ -1,5 +1,5 @@
 from django.shortcuts import render
-
+from .models import *
 # Create your views here.
 
 def home(request):
@@ -12,7 +12,9 @@ def contact(request):
     return render(request,"contact.html")
 
 def services(request):
-    return render(request,"services.html")
+    sherbime = Services.objects.all()
+    context = {"sherbime":sherbime}
+    return render(request,"services.html", context)
 
 def login(request):
     return render(request,"login.html")
