@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+ {% load static %}
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ORIS Dental Clinic</title>
+    <!-- Bootstrap CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="{% static 'images/icon.png' %}" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+   {% include 'navbar.html' %}
+    <section class="hero-banner">
+        <!-- Background Image -->
+        <div class="hero-bg"></div>
+        <div class="hero-overlay-gradient"></div>
+        <div class="container-fluid h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1 class="hero-title animate-fade-up">
+                        Welcome to Our <span class="gradient-text-white">Dental Clinic</span>
+                    </h1>
+                    <p class="hero-subtitle animate-fade-up delay-1">
+                        Your Smile, Our Priority - Professional Care You Can Trust
+                    </p>
+                    <div class="hero-buttons animate-fade-up delay-2">
+                        <a href="{% url 'contactPage' %}" class="btn btn-hero-primary">
+                            <i class="fas fa-calendar-check me-2"></i>Book Appointment
+                        </a>
+                        <a href="{% url 'aboutPage' %}" class="btn btn-hero-outline">
+                            <i class="fas fa-arrow-right me-2"></i>Learn More
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- carousel -->
+    <section class="modern-carousel py-5">
+        <div class="container-fluid">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title text-center">Why Choose Us</h2>
+                    <p class="section-subtitle text-center">Discover what makes us different</p>
+                </div>
+            </div>
+
+            <div id="modernCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-indicators modern-indicators">
+                    <button type="button" data-bs-target="#modernCarousel" data-bs-slide-to="0" class="active"></button>
+                    <button type="button" data-bs-target="#modernCarousel" data-bs-slide-to="1"></button>
+                    <button type="button" data-bs-target="#modernCarousel" data-bs-slide-to="2"></button>
+                </div>
+
+                <div class="carousel-inner">
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <img src="{% static 'images/dentist2.jpg' %}" class="d-block w-100" alt="Team">
+                        <div class="carousel-overlay"></div>
+
+                        <!-- Three Feature Boxes -->
+                        <div class="carousel-features">
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-user-md"></i>
+                                </div>
+                                <h4>Experienced Dentists</h4>
+                                <p>Our team is made up of highly experienced dentists committed to delivering
+                                    exceptional care.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                <h4>Prompt & Reliable Care</h4>
+                                <p>We're here to address your dental needs quickly and efficiently, ensuring your
+                                    comfort at every step.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-users"></i>
+                                </div>
+                                <h4>Comprehensive Dental Team</h4>
+                                <p>From routine checkups to advanced treatments, our team works together to provide
+                                    complete care.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <img src="{% static 'images/dentist3.jpg' %}" class="d-block w-100" alt="Technology">
+                        <div class="carousel-overlay"></div>
+
+                        <div class="carousel-features">
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-tooth"></i>
+                                </div>
+                                <h4>Modern Technology</h4>
+                                <p>Latest equipment and techniques for better results and accurate diagnoses.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-shield-alt"></i>
+                                </div>
+                                <h4>Safe & Sterile</h4>
+                                <p>We maintain the highest standards of hygiene and sterilization for your safety.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-award"></i>
+                                </div>
+                                <h4>Quality Assurance</h4>
+                                <p>Every procedure is performed with precision and attention to detail.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="carousel-item">
+                        <img src="{% static 'images/salle.jpg' %}" class="d-block w-100" alt="Environment">
+                        <div class="carousel-overlay"></div>
+
+                        <div class="carousel-features">
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-smile"></i>
+                                </div>
+                                <h4>Comfortable Environment</h4>
+                                <p>Maximum care and comfort for every patient in a relaxing atmosphere.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-heart"></i>
+                                </div>
+                                <h4>Patient-Centered Care</h4>
+                                <p>Your needs and comfort are always our top priority.</p>
+                            </div>
+
+                            <div class="feature-box">
+                                <div class="feature-icon-small">
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <h4>Exceptional Results</h4>
+                                <p>We're committed to delivering beautiful, healthy smiles that last.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="carousel-control-prev" type="button" data-bs-target="#modernCarousel"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-icon">
+                        <i class="fas fa-chevron-left"></i>
+                    </span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#modernCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-icon">
+                        <i class="fas fa-chevron-right"></i>
+                    </span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-modern py-5 ">
+        <div class="container-fluid">
+            <div class="row mb-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-subtitle">Comprehensive dental care for all your needs</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card-modern">
+                        <h4>Checkup</h4>
+                        <p>Regular dental examinations</p>
+                        <a href="{% url 'servicesPage' %}" class="service-link text-center">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card-modern">
+                        <h4>Cleaning</h4>
+                        <p>Professional teeth cleaning</p>
+                        <a href="{% url 'servicesPage' %}" class="service-link text-center">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card-modern">
+                        <h4>Filling</h4>
+                        <p>Quality cavity treatment</p>
+                        <a href="{% url 'servicesPage' %}" class="service-link text-center">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="service-card-modern">
+                        <h4>Whitening</h4>
+                        <p>Brighter, whiter smile</p>
+                        <a href="{% url 'servicesPage' %}" class="service-link text-center">Learn More <i class="fas fa-arrow-right ms-2"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section py-5 px-auto">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h2 class="cta-title text-center">Ready for a Brighter Smile?</h2>
+                    <p class="cta-text text-center">Book your appointment today and start your journey to better dental
+                        health!</p>
+                </div>
+                <div class="col-lg-4 text-lg-end text-center mt-4 mt-lg-0">
+                    <a href="{% url 'servicesPage' %}" class="btn btn-cta">
+                        <i class="fa-solid fa-calendar-days me-2"></i>Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+ {% include 'footer.html' %}
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear()
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

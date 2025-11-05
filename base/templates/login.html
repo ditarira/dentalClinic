@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+ {% load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log In</title>
+    <link rel="shortcut icon" href="{% static 'images/icon.png' %}" type="image/x-icon">
+    <link rel="stylesheet" href="{% static 'css/login.css' %}">
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-left">
+            <div class="logo"><img src="{% static 'images/icon.png' %}" alt="icon"></div>
+            <h1>ORIS</h1>
+            <p>Your trusted partner for comprehensive dental care and beautiful smiles</p>
+        </div>
+        
+        <div class="login-right">
+            <h2>Welcome Back</h2>
+            <p class="subtitle">Please login to access your account</p>
+            
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your password" required>
+                </div>
+                
+                <div class="form-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password">Forgot Password?</a>
+                </div>
+                
+                <button type="submit" class="login-btn">Login</button>
+                
+                <div class="divider">OR</div>
+                
+                <div class="register-link">
+                    Don't have an account? <a href="{% url 'registerPage' %}">Register Now</a>
+                </div>
+                <div class="home-link">
+           Go Back <a href="{% url 'homePage' %}"> Home</a>
+           </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>

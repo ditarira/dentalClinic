@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+ {% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - ORIS</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital@0;1&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="{% static 'images/icon.png'%}" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+<body>
+    {% include 'navbar.html' %}
+    {% comment %} <section class="about-banner">
+        <!-- Background Image -->
+        <div class="about-bg"></div>
+        <div class="about-overlay-gradient"></div>
+        <div class="container-fluid h-100">
+            <div class="row h-100 align-items-center">
+                <div class="col-lg-8 mx-auto text-center contact-content">
+                    <h1 class="about-title animate-fade-up">
+                        About ORIS Dental Clinic
+                    </h1>
+                    <a href="{% url 'homePage' %}" class="btn btn-contact-outline">Back to Home
+                    </a>
+                    <p class="about-contentt">Where expertise meets compassion in the heart of Tirana</p>
+                </div>
+            </div>
+        </div>
+    </section> {% endcomment %}
+   <section>
+    <p class="about-contentt">ABOUT</p>
+   </section>
+    <!-- About Section -->
+    <div class="about-section">
+        <div class="about-intro">
+            <span class="section-badge">Our Story</span>
+            <h2>Excellence in Dental Care Since Our Founding</h2>
+            <p>
+                ORIS Dental Clinic was established with a singular vision: to provide world-class dental care to the people of Tirana and beyond. Located in the vibrant heart of Albania's capital, we've built our reputation on a foundation of clinical excellence, cutting-edge technology, and genuine patient care.
+            </p>
+            <p>
+                Our name, ORIS, derives from the Latin word for "mouth," symbolizing our dedication to oral health and our commitment to being the voice of modern dentistry in Albania. From routine checkups to advanced cosmetic procedures, we believe every patient deserves personalized attention and treatment plans tailored to their unique needs.
+            </p>
+            <p>
+                At ORIS, we've created more than just a dental clinic—we've built a space where patients feel comfortable, respected, and confident in their care. Our state-of-the-art facility combines the latest dental technology with a warm, welcoming atmosphere that puts even the most anxious patients at ease.
+            </p>
+        </div>
+    </div>
+
+    <!-- Video Section -->
+    <div class="video-section">
+        <span class="section-badge">Discover ORIS</span>
+        <h2 style="font-size: 40px; color: #2d3748; margin-bottom: 30px;">Take a Tour of Our Clinic</h2>
+        <div class="video-placeholder">
+           <iframe 
+    width="100%" 
+    height="500" 
+    src="https://www.youtube.com/embed/x2rmM5aJWtw?autoplay=1&loop=1&playlist=x2rmM5aJWtw&mute=1" 
+    frameborder="0" 
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+    referrerpolicy="strict-origin-when-cross-origin" 
+    allowfullscreen  
+    style="border-radius: 10px;">
+</iframe>
+        </div>
+    </div>
+
+    <!-- Team Photo Section -->
+    <div class="team-photo-section">
+        <span class="section-badge">Our Team</span>
+        <h2>Meet the Faces Behind Your Smile</h2>
+        <div class="team-photo-placeholder">
+            <img src="{% static 'images/KLINIKA.jpg' %}" alt="klinika">
+        </div>
+    </div>
+
+    <!-- Doctors Section -->
+    <div class="doctors-section">
+        <div class="doctors-container">
+            <h2>Our Expert Dental Professionals</h2>
+            <div class="doctors-grid">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <div class="doctor-photo"><img src="?"></div>
+                    <div class="doctor-info">
+                        <div class="doctor-name">Dr. Elena Marku</div>
+                        <div class="doctor-specialty">General & Cosmetic Dentistry</div>
+                        <div class="doctor-credentials">DDS, University of Tirana Medical School<br>15+ years of experience</div>
+                        <p class="doctor-bio">
+                            Dr. Marku is our founding dentist and clinic director. Specializing in cosmetic dentistry and smile makeovers, she has transformed thousands of smiles with her meticulous attention to detail and artistic approach to dental aesthetics.
+                        </p>
+                        <div class="doctor-languages">
+                            <span class="language-tag">Albanian</span>
+                            <span class="language-tag">English</span>
+                            <span class="language-tag">Italian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <div class="doctor-photo">[Photo Placeholder]</div>
+                    <div class="doctor-info">
+                        <div class="doctor-name">Dr. Arben Kola</div>
+                        <div class="doctor-specialty">Orthodontics & Implantology</div>
+                        <div class="doctor-credentials">DDS, DMD Orthodontics<br>12+ years of experience</div>
+                        <p class="doctor-bio">
+                            Dr. Kola brings expertise in orthodontics and dental implants. With advanced training in invisible aligners and modern implant techniques, he helps patients achieve perfectly aligned smiles using the latest minimally invasive approaches.
+                        </p>
+                        <div class="doctor-languages">
+                            <span class="language-tag">Albanian</span>
+                            <span class="language-tag">English</span>
+                            <span class="language-tag">German</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <div class="doctor-photo">[Photo Placeholder]</div>
+                    <div class="doctor-info">
+                        <div class="doctor-name">Dr. Anjeza Hoxha</div>
+                        <div class="doctor-specialty">Pediatric Dentistry</div>
+                        <div class="doctor-credentials">DDS, Pediatric Dentistry Certification<br>10+ years of experience</div>
+                        <p class="doctor-bio">
+                            Dr. Hoxha specializes in making dental visits enjoyable for our youngest patients. Her gentle approach and expertise in pediatric care ensure children develop healthy dental habits and positive associations with dental care from an early age.
+                        </p>
+                        <div class="doctor-languages">
+                            <span class="language-tag">Albanian</span>
+                            <span class="language-tag">English</span>
+                            <span class="language-tag">French</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Doctor 4 -->
+                <div class="doctor-card">
+                    <div class="doctor-photo">[Photo Placeholder]</div>
+                    <div class="doctor-info">
+                        <div class="doctor-name">Dr. Bledar Shehu</div>
+                        <div class="doctor-specialty">Endodontics & Oral Surgery</div>
+                        <div class="doctor-credentials">DDS, Advanced Endodontics<br>14+ years of experience</div>
+                        <p class="doctor-bio">
+                            Dr. Shehu is our specialist in root canal therapy and oral surgery. Known for his precision and pain-free techniques, he handles even the most complex cases with expertise, ensuring optimal outcomes and patient comfort throughout treatment.
+                        </p>
+                        <div class="doctor-languages">
+                            <span class="language-tag">Albanian</span>
+                            <span class="language-tag">English</span>
+                            <span class="language-tag">Greek</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Values Section -->
+    <div class="values-section">
+        <span class="section-badge" style="display: block; text-align: center;">Our Values</span>
+        <h2>What Drives Us Every Day</h2>
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">✓</div>
+                <h3>Excellence</h3>
+                <p>We maintain the highest standards in dental care, continuously updating our skills and technology to provide you with the best treatments available.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">♥</div>
+                <h3>Compassion</h3>
+                <p>We treat every patient like family, understanding that dental visits can be stressful and ensuring you feel comfortable and cared for throughout your journey.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">⚡</div>
+                <h3>Innovation</h3>
+                <p>We embrace the latest dental technologies and techniques, from digital imaging to laser dentistry, ensuring efficient and effective treatments.</p>
+            </div>
+            <div class="value-card">
+                <div class="value-icon">◉</div>
+                <h3>Integrity</h3>
+                <p>We believe in transparent communication and honest treatment recommendations, always putting your health and wellbeing first in every decision.</p>
+            </div>
+        </div>
+    </div>
+
+    {% include 'footer.html' %}
+
+    <!-- js jone -->
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear()
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/about.js"></script>
+</body>
+</html>

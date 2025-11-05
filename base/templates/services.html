@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - ORIS</title>
+    <!-- Bootstrap CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Karla:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="shortcut icon" href="{% static 'images/icon.png' %}" type="image/x-icon" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+  </head>
+  <body>
+  {% include 'navbar.html' %}
+  <section class="services-banner">
+      <!-- Background Image -->
+      <div class="services-bg"></div>
+      <div class="services-overlay-gradient"></div>
+      <div class="container-fluid h-100">
+        <div class="row h-100 align-items-center">
+          <div class="col-lg-8 mx-auto text-center services-content">
+            <h1 class="services-title animate-fade-up">Our Services</h1>
+            <a href="{% url 'homePage' %}" class="btn btn-services-outline"
+              >Back to Home
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- services -->
+    <section class="services-section py-5">
+      <div class="container-fluid">
+        <!-- Section Header -->
+        <div class="row mb-5">
+          <div class="col-lg-8 mx-auto text-center">
+            <span class="section-badge">Our Services</span>
+            <h2 class="section-title">Comprehensive Dental Care</h2>
+            <p class="section-subtitle">
+              Professional treatments for all your dental needs
+            </p>
+          </div>
+        </div>
+        <!-- Services Grid -->
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-teeth"></i>
+              </div>
+              <h3 class="service-title">Routine Checkup</h3>
+              <p class="service-description">
+                Regular dental examinations to maintain optimal oral health and
+                prevent future problems.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Complete oral examination</li>
+                <li><i class="fas fa-check"></i> X-rays if needed</li>
+                <li><i class="fas fa-check"></i> Preventive advice</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 30 mins</span
+                >
+                <a href="{% url 'servicesPage' %}"class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fa-solid fa-spray-can-sparkles"></i>
+              </div>
+              <h3 class="service-title">Teeth Cleaning</h3>
+              <p class="service-description">
+                Professional deep cleaning to remove plaque, tartar, and stains
+                for a brighter smile.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Plaque & tartar removal</li>
+                <li><i class="fas fa-check"></i> Polishing & fluoride</li>
+                <li><i class="fas fa-check"></i> Stain removal</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 45 mins</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <h3 class="service-title">Dental Filling</h3>
+              <p class="service-description">
+                Quality cavity treatment using modern materials to restore tooth
+                function and appearance.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Composite fillings</li>
+                <li><i class="fas fa-check"></i> Pain-free procedure</li>
+                <li><i class="fas fa-check"></i> Natural appearance</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 60 mins</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-smile-beam"></i>
+              </div>
+              <h3 class="service-title">Teeth Whitening</h3>
+              <p class="service-description">
+                Professional whitening treatment for a brighter, more confident
+                smile in just one visit.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Safe & effective</li>
+                <li><i class="fas fa-check"></i> Immediate results</li>
+                <li><i class="fas fa-check"></i> Long-lasting effect</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 90 mins</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-syringe"></i>
+              </div>
+              <h3 class="service-title">Root Canal Treatment</h3>
+              <p class="service-description">
+                Advanced endodontic treatment to save infected teeth and
+                eliminate pain effectively.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Pain relief</li>
+                <li><i class="fas fa-check"></i> Save natural tooth</li>
+                <li><i class="fas fa-check"></i> Modern technology</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 90 mins</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <h3 class="service-title">Tooth Extraction</h3>
+              <p class="service-description">
+                Safe and comfortable tooth removal when necessary, with minimal
+                discomfort and fast healing.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Gentle procedure</li>
+                <li><i class="fas fa-check"></i> Local anesthesia</li>
+                <li><i class="fas fa-check"></i> Post-care support</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 45 mins</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card featured">
+              <div class="featured-badge">Popular</div>
+              <div class="service-icon">
+                <i class="fas fa-tooth"></i>
+              </div>
+              <h3 class="service-title">Dental Implants</h3>
+              <p class="service-description">
+                Permanent tooth replacement solution that looks, feels, and
+                functions like natural teeth.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Permanent solution</li>
+                <li><i class="fas fa-check"></i> Natural appearance</li>
+                <li><i class="fas fa-check"></i> High success rate</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> Multiple visits</span
+                >
+                <a href="services.html" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-teeth-open"></i>
+              </div>
+              <h3 class="service-title">Orthodontics</h3>
+              <p class="service-description">
+                Braces and clear aligners to straighten teeth and correct bite
+                problems for a perfect smile.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Traditional braces</li>
+                <li><i class="fas fa-check"></i> Clear aligners</li>
+                <li><i class="fas fa-check"></i> All ages welcome</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> 12-24 months</span
+                >
+                <a href="{% url 'servicesPage' %}"class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card">
+              <div class="service-icon">
+                <i class="fas fa-smile"></i>
+              </div>
+              <h3 class="service-title">Cosmetic Dentistry</h3>
+              <p class="service-description">
+                Transform your smile with veneers, bonding, and other aesthetic
+                dental procedures.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> Veneers</li>
+                <li><i class="fas fa-check"></i> Bonding</li>
+                <li><i class="fas fa-check"></i> Smile makeover</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> Varies</span
+                >
+                <a href="{% url 'servicesPage' %}" class="service-link"
+                  >Learn More <i class="fas fa-arrow-right"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="service-card emergency">
+              <div class="emergency-badge">24/7</div>
+              <div class="service-icon">
+                <i class="fas fa-ambulance"></i>
+              </div>
+              <h3 class="service-title">Emergency Care</h3>
+              <p class="service-description">
+                Immediate dental care available 24/7 for urgent dental problems
+                and emergencies.
+              </p>
+              <ul class="service-features">
+                <li><i class="fas fa-check"></i> 24/7 availability</li>
+                <li><i class="fas fa-check"></i> Immediate relief</li>
+                <li><i class="fas fa-check"></i> Expert care</li>
+              </ul>
+              <div class="service-footer">
+                <span class="service-duration"
+                  ><i class="far fa-clock"></i> Immediate</span
+                >
+                <a href="{% url 'contactPage' %}" class="service-link urgent"
+                  >Call Now <i class="fas fa-phone"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row mt-5">
+          <div class="col-12 text-center">
+            <a href="{% url 'contactPage' %}" class="btn btn-primary btn-lg">
+              <i class="fas fa-calendar-check me-2"></i>Book Your Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+{% include 'footer.html '%}
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/contact.js"></script>
+  </body>
+</html>
