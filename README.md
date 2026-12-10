@@ -17,16 +17,4 @@ dentalclinic/
 ├── db.sqlite3          # SQLite database
 └── manage.py           # Django CLI utility
 
-git clone [https://github.com/ditarira/](https://github.com/ditarira/)<your-repo-name>.git
-cd dentalclinic
-
-python -m venv venv
-# Windows:
-venv\Scripts\activate
-# macOS/Linux:
-source venv/bin/activate
-
-pip install django
-python manage.py migrate
-python manage.py runserver
 
